@@ -11,24 +11,27 @@
 
 ### 🚀 About Me
 
-I believe technology is not just about writing code — it's about solving real-world problems, turning ideas into intelligent solutions, and creating meaningful impact through innovation.
+## 💫 About Me
 
-I am a passionate final-year B.Tech Computer Science and Engineering student specializing in Artificial Intelligence and Machine Learning (AI & ML). My interests lie at the intersection of Artificial Intelligence, Generative AI, Agentic AI, and Data Engineering, with a strong focus on building practical, AI-powered applications.
+Final-year B.Tech CSE (AIML) student at Alliance University, Bengaluru, passionate about building practical AI-powered applications that solve real-world problems.
 
-What I work on:
+🔭 **I'm currently working on**
+Building AI-powered applications using Python, Generative AI, and RAG (Retrieval-Augmented Generation), and exploring Agentic AI systems that can reason, plan, and perform tasks. I'm also working as a Technology Intern (AIML) at Alliance University.
 
-— Explore and build AI/ML solutions using Python, Machine Learning, and Deep Learning.
-— Develop Generative AI applications using Large Language Models (LLMs), Retrieval-Augmented Generation (RAG), and Prompt Engineering.
-— Explore Agentic AI concepts to build intelligent systems that can reason, plan, and perform tasks.
-— Work with data using SQL, Python, Pandas, NumPy, and Data Analytics techniques.
-— Explore Data Engineering concepts, data processing, and database management.
-— Develop Computer Vision applications using OpenCV, YOLOv8, and image processing techniques.
+👯 **I'm looking to collaborate on**
+Beginner-friendly open-source projects in AI/ML, Generative AI, Computer Vision, and data analytics.
 
-I also enjoy applying my knowledge through hands-on projects, including AI-powered applications and Computer Vision solutions, where I focus on turning concepts into practical implementations.
+🤝 **I'm looking for help with**
+Deepening my understanding of system design, building production-ready AI applications, and deploying ML models as REST APIs.
 
-I enjoy taking on challenges, exploring emerging technologies, learning by building projects, and continuously improving my technical skills. I believe that practical experience and continuous learning are the keys to becoming a better engineer.
+🌱 **I'm currently learning**
+Agentic AI development, RAG pipelines, LLM applications, prompt engineering, and High-Level / Low-Level System Design.
 
-My goal is to bridge the gap between technology and real-world applications by developing intelligent, scalable, and impactful solutions.
+💬 **Ask me about**
+Python, SQL, data analysis with Pandas and NumPy, Computer Vision with OpenCV and YOLOv8, or my ParkEase smart parking project.
+
+⚡ **Fun fact**
+I built ParkEase, an AI smart parking system that detects vehicles in real time using YOLOv8 and OpenCV.
 
 - 📫 Reach me at **narayanareddy701390@gmail.com**
 
@@ -89,15 +92,26 @@ My goal is to bridge the gap between technology and real-world applications by d
 ### 📌 Featured Projects
 
 **🅿️ [ParkEase: AI-Enabled Smart Parking System](https://github.com/Narayana276/ParkEase)**
-AI-powered smart parking system using **YOLOv8** for real-time vehicle detection and **OpenCV** for parking slot occupancy detection, reducing vehicle search time and traffic congestion.
-`Python` `OpenCV` `YOLOv8`
 
-**🧠 [Quiz Application](https://github.com/Narayana276/Quiz-Application)**
-Interactive quiz app with a responsive UI, multiple-choice questions, and real-time score calculation.
-`HTML` `CSS` `JavaScript`
+An AI-powered system that monitors parking areas using a CCTV feed and detects slot occupancy in real time, reducing vehicle search time and traffic congestion.
 
----
+- Captures live video with **OpenCV** and processes it frame by frame
+- Detects vehicles using **YOLOv8** with bounding boxes and confidence scores
+- Compares detected vehicle positions with predefined parking slot coordinates (stored in JSON) to mark each slot as occupied or available
+- Shows a live dashboard with total, occupied, and available spaces, occupancy percentage, and per-slot status
+`Python` `OpenCV` `YOLOv8`g
 
+**🔍 [Agentic Product Reviewer: AI-Powered Quality Inspection System](https://github.com/<your-username>/Agentic-Product-Reviewer)**
+
+A full-stack quality inspection platform that analyzes product images for defects, routes flagged issues to the right review team, and requires human sign-off before finalizing outcomes — built for industrial-style visual QA workflows.
+
+- Built with **Next.js 14, TypeScript, FastAPI, and PostgreSQL**, with async backend tasks for continuous batch processing
+- Uses **GPT-4o mini (vision)** to detect defects against product criteria and known-good reference images, with confidence-scored, correctable regions
+- Supports **annotation-assisted, AI-only, and manual inspection modes**, including MVTec-style dataset import with ground-truth masks
+- Routes findings into **issue-based manager inboxes** (contamination, cracks, surface, components) with idempotent assignment repair
+- Includes a **batch dashboard** with activity charts, manager workload, and downloadable review reports
+- Covered by **integration tests** (pytest) for concurrent processing, approval guards, and routing logic
+- 
 ### 📊 GitHub Stats
 
 <p align="center">
