@@ -1,15 +1,19 @@
 <h1 align="center">Hi 👋, I'm Narayana Reddy</h1>
-<h3 align="center">AI/ML Enthusiast | Python & SQL | B.Tech CSE (AIML), Alliance University</h3>
+<h3 align="center">AI/ML Engineer in the making | Building end-to-end ML & full-stack systems | B.Tech CSE (AIML), Alliance University</h3>
 
 <p align="center">
-  <a href="https://linkedin.com/in/your-linkedin-handle"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-  <a href="mailto:narayanareddy701390@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-  <a href="https://www.hackerrank.com/your-hackerrank-handle"><img src="https://img.shields.io/badge/HackerRank-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white"/></a>
+Final-year CS student focused on AI/ML and software engineering. I build practical, end-to-end projects — computer vision pipelines, full-stack AI apps, and automation systems — and I'm actively preparing for SWE/AI/ML roles.
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/y-narayana-reddy/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+  <a href="mailto:narayanareddy70139@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+  <a href="https://github.com/Narayana276"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
+  <a href="https://leetcode.com/u/YanamalaNarayanaReddy_20/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=white"/></a>
+  <a href="https://www.hackerrank.com/profile/narayanareddy701"><img src="https://img.shields.io/badge/HackerRank-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white"/></a>
 </p>
 
 ---
-
-### 🚀 About Me
 
 ## 💫 About Me
 
