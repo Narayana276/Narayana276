@@ -36,11 +36,6 @@ My goal is to bridge the gap between technology and real-world applications by d
 
 ### 🛠️ Tech Stack
 
-### 🛠️ Tech Stack
-
-**Languages:**
-### 🛠️ Tech Stack
-
 **Languages:**
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=databricks&logoColor=white)
