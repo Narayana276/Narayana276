@@ -11,11 +11,25 @@
 
 ### 🚀 About Me
 
-- 🎓 B.Tech CSE (AI & ML) @ Alliance University, Bengaluru — CGPA 8.1/10
-- 🔭 Currently exploring Machine Learning, Deep Learning & Generative AI/LLMs
-- 💼 Past: Data Analytics Intern @ Airkrit India — Python, SQL, Excel-based data analysis
-- 🏆 Certified: Oracle Cloud Infrastructure Generative AI Professional, Microsoft Azure AI Fundamentals
-- 🌱 Building projects in Computer Vision and full-stack web apps
+I believe technology is not just about writing code — it's about solving real-world problems, turning ideas into intelligent solutions, and creating meaningful impact through innovation.
+
+I am a passionate final-year B.Tech Computer Science and Engineering student specializing in Artificial Intelligence and Machine Learning (AI & ML). My interests lie at the intersection of Artificial Intelligence, Generative AI, Agentic AI, and Data Engineering, with a strong focus on building practical, AI-powered applications.
+
+What I work on:
+
+— Explore and build AI/ML solutions using Python, Machine Learning, and Deep Learning.
+— Develop Generative AI applications using Large Language Models (LLMs), Retrieval-Augmented Generation (RAG), and Prompt Engineering.
+— Explore Agentic AI concepts to build intelligent systems that can reason, plan, and perform tasks.
+— Work with data using SQL, Python, Pandas, NumPy, and Data Analytics techniques.
+— Explore Data Engineering concepts, data processing, and database management.
+— Develop Computer Vision applications using OpenCV, YOLOv8, and image processing techniques.
+
+I also enjoy applying my knowledge through hands-on projects, including AI-powered applications and Computer Vision solutions, where I focus on turning concepts into practical implementations.
+
+I enjoy taking on challenges, exploring emerging technologies, learning by building projects, and continuously improving my technical skills. I believe that practical experience and continuous learning are the keys to becoming a better engineer.
+
+My goal is to bridge the gap between technology and real-world applications by developing intelligent, scalable, and impactful solutions.
+
 - 📫 Reach me at **narayanareddy701390@gmail.com**
 
 ---
