@@ -36,25 +36,61 @@ My goal is to bridge the gap between technology and real-world applications by d
 
 ### 🛠️ Tech Stack
 
-**Languages**
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+### 🛠️ Tech Stack
 
-**AI/ML & Data**
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
+**Languages:**
+### 🛠️ Tech Stack
 
-**Tools**
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+**Languages:**
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=databricks&logoColor=white)
 
----
+**AI/ML:**
+![Machine Learning](https://img.shields.io/badge/Machine_Learning-FF6F00?style=flat&logo=scikitlearn&logoColor=white)
+![Deep Learning](https://img.shields.io/badge/Deep_Learning-FF6F00?style=flat&logo=tensorflow&logoColor=white)
+![Generative AI](https://img.shields.io/badge/Generative_AI-412991?style=flat&logo=openai&logoColor=white)
+![LLMs](https://img.shields.io/badge/LLMs-412991?style=flat&logo=openai&logoColor=white)
+![Agentic AI](https://img.shields.io/badge/Agentic_AI-0A66C2?style=flat&logo=robotframework&logoColor=white)
+![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-8A2BE2?style=flat)
+![Generative AI Tools](https://img.shields.io/badge/Generative_AI_Tools-412991?style=flat)
+![RAG](https://img.shields.io/badge/RAG-412991?style=flat&logo=openai&logoColor=white)
 
+**Data:**
+![Statistics](https://img.shields.io/badge/Statistics-2E8B57?style=flat)
+![Data Science](https://img.shields.io/badge/Data_Science-2E8B57?style=flat)
+![Data Preparation](https://img.shields.io/badge/Data_Preparation-2E8B57?style=flat)
+![Big Data](https://img.shields.io/badge/Big_Data-2E8B57?style=flat)
+
+**Libraries:**
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white)
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat&logo=scikitlearn&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat&logo=opencv&logoColor=white)
+
+**Databases:**
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
+![DBMS](https://img.shields.io/badge/DBMS-4479A1?style=flat)
+
+**Backend & APIs:**
+![REST APIs](https://img.shields.io/badge/REST_APIs-009688?style=flat)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat&logo=postman&logoColor=white)
+
+**Software Engineering:**
+![System Design](https://img.shields.io/badge/System_Design-455A64?style=flat)
+![HLD](https://img.shields.io/badge/High--Level_Design-455A64?style=flat)
+![LLD](https://img.shields.io/badge/Low--Level_Design-455A64?style=flat)
+![OOP](https://img.shields.io/badge/OOP-455A64?style=flat)
+![SDLC](https://img.shields.io/badge/SDLC-455A64?style=flat)
+
+**Tools:**
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat&logo=visualstudiocode&logoColor=white)
+![Google Colab](https://img.shields.io/badge/Google_Colab-F9AB00?style=flat&logo=googlecolab&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat&logo=jupyter&logoColor=white)
+![Excel](https://img.shields.io/badge/Excel-217346?style=flat&logo=microsoftexcel&logoColor=white)
+
+**Core CS:** Operating Systems • Computer Networks • Data Structures & Algorithms • Problem Solving
 ### 📌 Featured Projects
 
 **🅿️ [ParkEase: AI-Enabled Smart Parking System](https://github.com/Narayana276/ParkEase)**
